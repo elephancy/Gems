@@ -176,7 +176,6 @@ public final class BonusSelectionScreen extends GemsScreenBase {
         boolean isAbility = showingAbilities;
         boolean currentlyClaimed = entry.claimed();
         
-        // Check if trying to claim but at limit
         if (!currentlyClaimed) {
             int currentClaims = countClaims(isAbility);
             int max = isAbility ? maxAbilities : maxPassives;

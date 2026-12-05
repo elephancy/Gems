@@ -27,3 +27,13 @@ replay_pid*
 /Second-Chance/
 /assets/
 /bin/
+
+# Local dependencies, build output, and data
+.env
+.env.*
+dist/
+node_modules/
+/datasets/
+!.env.example
+!.env.sample
+!.env.template

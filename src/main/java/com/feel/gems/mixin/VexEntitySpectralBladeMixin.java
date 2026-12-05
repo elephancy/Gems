@@ -39,7 +39,6 @@ public abstract class VexEntitySpectralBladeMixin {
         
         Set<String> tags = self.entityTags();
         
-        // Check if this is a spectral blade
         if (!tags.contains("gems_spectral_blade")) {
             return;
         }
