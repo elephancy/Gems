@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RCR",
+    "DSD",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "minecraft:clock",
+    "D": "minecraft:diamond",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:third_strike_blade"
+  }
+}

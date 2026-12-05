@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TCT",
+    "DSD",
+    "TCT"
+  ],
+  "key": {
+    "T": "minecraft:tnt",
+    "C": "minecraft:fire_charge",
+    "D": "minecraft:diamond",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:demolition_blade"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ADA",
+    "NPN",
+    "ADA"
+  ],
+  "key": {
+    "A": "minecraft:ancient_debris",
+    "D": "minecraft:diamond",
+    "N": "minecraft:netherite_ingot",
+    "P": "minecraft:netherite_pickaxe"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:earthsplitter_pick"
+  }
+}

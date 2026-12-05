@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "RTR",
+    "CPC"
+  ],
+  "key": {
+    "C": "minecraft:chorus_fruit",
+    "P": "minecraft:ender_pearl",
+    "R": "minecraft:crying_obsidian",
+    "T": "minecraft:recovery_compass"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:recall_relic"
+  }
+}

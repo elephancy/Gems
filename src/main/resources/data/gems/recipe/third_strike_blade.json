@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "RCR",
+    "NSN",
+    "RCR"
+  ],
+  "key": {
+    "R": "minecraft:redstone_block",
+    "C": "minecraft:clock",
+    "N": "minecraft:netherite_ingot",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:third_strike_blade"
+  }
+}

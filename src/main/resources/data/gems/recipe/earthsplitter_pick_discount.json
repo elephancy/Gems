@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ODO",
+    "NPN",
+    "ODO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "D": "minecraft:diamond",
+    "N": "minecraft:netherite_scrap",
+    "P": "minecraft:netherite_pickaxe"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:earthsplitter_pick"
+  }
+}

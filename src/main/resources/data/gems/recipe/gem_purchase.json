@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EBE",
+    "DND",
+    "EBE"
+  ],
+  "key": {
+    "N": "minecraft:netherite_block",
+    "B": "minecraft:beacon",
+    "D": "minecraft:diamond_block",
+    "E": "minecraft:end_crystal"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:gem_purchase"
+  }
+}

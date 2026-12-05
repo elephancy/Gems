@@ -1,0 +1,11 @@
+package com.feel.gems.augment;
+
+public enum AugmentModifierType {
+    COOLDOWN_MULTIPLIER,
+    DURATION_MULTIPLIER,
+    PASSIVE_AMP_BONUS,
+    LEGENDARY_ATTACK_DAMAGE,
+    LEGENDARY_ATTACK_SPEED,
+    LEGENDARY_MOVE_SPEED,
+    LEGENDARY_ARMOR
+}

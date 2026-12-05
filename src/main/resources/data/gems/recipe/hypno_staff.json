@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    " T ",
+    " B "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "T": "minecraft:totem_of_undying",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:hypno_staff"
+  }
+}

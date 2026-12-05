@@ -1,0 +1,348 @@
+{
+  "gems": [
+    {
+      "id": "astra",
+      "passives": [
+        "gems:soul_capture",
+        "gems:soul_healing"
+      ],
+      "abilities": [
+        "gems:shadow_anchor",
+        "gems:dimensional_void",
+        "gems:astral_daggers",
+        "gems:unbounded",
+        "gems:astral_camera",
+        "gems:spook",
+        "gems:tag"
+      ]
+    },
+    {
+      "id": "fire",
+      "passives": [
+        "gems:fire_resistance",
+        "gems:auto_smelt",
+        "gems:auto_enchant_fire_aspect"
+      ],
+      "abilities": [
+        "gems:cosy_campfire",
+        "gems:heat_haze_zone",
+        "gems:fireball",
+        "gems:meteor_shower"
+      ]
+    },
+    {
+      "id": "flux",
+      "passives": [
+        "gems:flux_charge_storage",
+        "gems:flux_ally_inversion",
+        "gems:flux_overcharge_ramp",
+        "gems:flux_capacitor",
+        "gems:flux_conductivity",
+        "gems:flux_insulation"
+      ],
+      "abilities": [
+        "gems:flux_beam",
+        "gems:static_burst",
+        "gems:flux_surge",
+        "gems:flux_discharge"
+      ]
+    },
+    {
+      "id": "life",
+      "passives": [
+        "gems:auto_enchant_unbreaking",
+        "gems:double_saturation"
+      ],
+      "abilities": [
+        "gems:vitality_vortex",
+        "gems:health_drain",
+        "gems:life_swap",
+        "gems:life_circle",
+        "gems:heart_lock"
+      ]
+    },
+    {
+      "id": "puff",
+      "passives": [
+        "gems:fall_damage_immunity",
+        "gems:auto_enchant_power",
+        "gems:auto_enchant_punch",
+        "gems:sculk_silence",
+        "gems:crop_trample_immunity",
+        "gems:puff_windborne"
+      ],
+      "abilities": [
+        "gems:double_jump",
+        "gems:dash",
+        "gems:breezy_bash",
+        "gems:group_breezy_bash",
+        "gems:puff_gust"
+      ]
+    },
+    {
+      "id": "speed",
+      "passives": [
+        "gems:speed_i",
+        "gems:speed_haste",
+        "gems:speed_momentum",
+        "gems:speed_frictionless"
+      ],
+      "abilities": [
+        "gems:arc_shot",
+        "gems:speed_storm",
+        "gems:terminal_velocity",
+        "gems:speed_slipstream",
+        "gems:speed_afterimage",
+        "gems:speed_tempo_shift",
+        "gems:speed_auto_step"
+      ]
+    },
+    {
+      "id": "strength",
+      "passives": [
+        "gems:strength_i",
+        "gems:auto_enchant_sharpness",
+        "gems:strength_adrenaline"
+      ],
+      "abilities": [
+        "gems:nullify",
+        "gems:frailer",
+        "gems:bounty_hunting",
+        "gems:chad_strength"
+      ]
+    },
+    {
+      "id": "wealth",
+      "passives": [
+        "gems:auto_enchant_mending",
+        "gems:auto_enchant_fortune",
+        "gems:auto_enchant_looting",
+        "gems:luck",
+        "gems:hero_of_the_village",
+        "gems:wealth_cured_prices",
+        "gems:durability_chip",
+        "gems:armor_mend_on_hit",
+        "gems:double_debris"
+      ],
+      "abilities": [
+        "gems:pockets",
+        "gems:fumble",
+        "gems:hotbar_lock",
+        "gems:amplification",
+        "gems:rich_rush"
+      ]
+    },
+    {
+      "id": "terror",
+      "passives": [
+        "gems:terror_dread_aura",
+        "gems:terror_fearless",
+        "gems:terror_blood_price"
+      ],
+      "abilities": [
+        "gems:terror_rig",
+        "gems:terror_remote_charge",
+        "gems:terror_panic_ring",
+        "gems:terror_breach_charge",
+        "gems:terror_trade"
+      ]
+    },
+    {
+      "id": "summoner",
+      "passives": [
+        "gems:summoner_bond",
+        "gems:summoner_commanders_mark",
+        "gems:summoner_soulbound",
+        "gems:summoner_familiars_blessing"
+      ],
+      "abilities": [
+        "gems:summon_slot_1",
+        "gems:summon_slot_2",
+        "gems:summon_slot_3",
+        "gems:summon_slot_4",
+        "gems:summon_slot_5",
+        "gems:summon_recall"
+      ]
+    },
+    {
+      "id": "space",
+      "passives": [
+        "gems:space_lunar_scaling",
+        "gems:space_low_gravity",
+        "gems:space_starshield"
+      ],
+      "abilities": [
+        "gems:space_orbital_laser",
+        "gems:space_orbital_laser_mining",
+        "gems:space_gravity_field",
+        "gems:space_black_hole",
+        "gems:space_white_hole"
+      ]
+    },
+    {
+      "id": "reaper",
+      "passives": [
+        "gems:reaper_rot_eater",
+        "gems:reaper_undead_ward",
+        "gems:reaper_harvest"
+      ],
+      "abilities": [
+        "gems:reaper_grave_steed",
+        "gems:reaper_withering_strikes",
+        "gems:reaper_death_oath",
+        "gems:reaper_retribution",
+        "gems:reaper_scythe_sweep",
+        "gems:reaper_blood_charge",
+        "gems:reaper_shadow_clone"
+      ]
+    },
+    {
+      "id": "pillager",
+      "passives": [
+        "gems:pillager_raiders_training",
+        "gems:pillager_shieldbreaker",
+        "gems:pillager_illager_discipline",
+        "gems:pillager_crossbow_mastery",
+        "gems:pillager_raider_stride"
+      ],
+      "abilities": [
+        "gems:pillager_fangs",
+        "gems:pillager_ravage",
+        "gems:pillager_vindicator_break",
+        "gems:pillager_volley",
+        "gems:pillager_warhorn",
+        "gems:pillager_snare"
+      ]
+    },
+    {
+      "id": "spy",
+      "passives": [
+        "gems:spy_stillness_cloak",
+        "gems:spy_silent_step",
+        "gems:spy_false_signature",
+        "gems:spy_backstep",
+        "gems:spy_quick_hands"
+      ],
+      "abilities": [
+        "gems:spy_mimic_form",
+        "gems:spy_echo",
+        "gems:spy_steal",
+        "gems:spy_smoke_bomb",
+        "gems:spy_stolen_cast",
+        "gems:spy_skinshift"
+      ]
+    },
+    {
+      "id": "beacon",
+      "passives": [
+        "gems:beacon_core",
+        "gems:beacon_stabilize",
+        "gems:beacon_rally"
+      ],
+      "abilities": [
+        "gems:beacon_aura_speed",
+        "gems:beacon_aura_haste",
+        "gems:beacon_aura_resistance",
+        "gems:beacon_aura_jump",
+        "gems:beacon_aura_strength",
+        "gems:beacon_aura_regen"
+      ]
+    },
+    {
+      "id": "air",
+      "passives": [
+        "gems:air_windburst_mace",
+        "gems:air_aerial_guard",
+        "gems:air_wind_shear"
+      ],
+      "abilities": [
+        "gems:air_wind_jump",
+        "gems:air_gale_slam",
+        "gems:air_crosswind",
+        "gems:air_dash"
+      ]
+    },
+    {
+      "id": "void",
+      "passives": [
+        "gems:void_immunity"
+      ],
+      "abilities": []
+    },
+    {
+      "id": "chaos",
+      "passives": [
+        "gems:chaos_random_rotation"
+      ],
+      "abilities": []
+    },
+    {
+      "id": "prism",
+      "passives": [],
+      "abilities": []
+    },
+    {
+      "id": "duelist",
+      "passives": [
+        "gems:duelist_riposte",
+        "gems:duelist_focus",
+        "gems:duelist_combat_stance"
+      ],
+      "abilities": [
+        "gems:duelist_lunge",
+        "gems:duelist_parry",
+        "gems:duelist_rapid_strike",
+        "gems:duelist_flourish",
+        "gems:duelist_mirror_match",
+        "gems:duelist_blade_dance"
+      ]
+    },
+    {
+      "id": "hunter",
+      "passives": [
+        "gems:hunter_prey_mark",
+        "gems:hunter_trackers_eye",
+        "gems:hunter_trophy_hunter"
+      ],
+      "abilities": [
+        "gems:hunter_hunting_trap",
+        "gems:hunter_pounce",
+        "gems:hunter_net_shot",
+        "gems:hunter_crippling_shot",
+        "gems:hunter_pack_tactics",
+        "gems:hunter_call_the_pack",
+        "gems:hunter_origin_tracking"
+      ]
+    },
+    {
+      "id": "sentinel",
+      "passives": [
+        "gems:sentinel_guardian_aura",
+        "gems:sentinel_fortress",
+        "gems:sentinel_retribution_thorns"
+      ],
+      "abilities": [
+        "gems:sentinel_shield_wall",
+        "gems:sentinel_taunt",
+        "gems:sentinel_intervention",
+        "gems:sentinel_rally_cry",
+        "gems:sentinel_lockdown"
+      ]
+    },
+    {
+      "id": "trickster",
+      "passives": [
+        "gems:trickster_sleight_of_hand",
+        "gems:trickster_chaos_agent",
+        "gems:trickster_slippery"
+      ],
+      "abilities": [
+        "gems:trickster_shadow_swap",
+        "gems:trickster_mirage",
+        "gems:trickster_glitch_step",
+        "gems:trickster_puppet_master",
+        "gems:trickster_mind_games"
+      ]
+    }
+  ]
+}

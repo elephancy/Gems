@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PEP",
+    "SBS",
+    "PEP"
+  ],
+  "key": {
+    "P": "minecraft:phantom_membrane",
+    "E": "minecraft:ender_eye",
+    "S": "minecraft:spyglass",
+    "B": "minecraft:bow"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:hunters_sight_bow"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.feel.gems.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "client-gems-refmap.json",
+  "client": [
+    "KeyboardHotbarAbilityMixin",
+    "KeyboardInputTricksterMixin",
+    "accessor.InputAccessor",
+    "AbstractClientPlayerEntityNameMixin",
+    "PlayerListEntrySkinshiftNameMixin",
+    "PlayerListEntrySkinshiftSkinMixin",
+    "AbstractClientPlayerEntitySkinshiftSkinMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

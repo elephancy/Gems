@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "FHF",
+    "DBD",
+    "FHF"
+  ],
+  "key": {
+    "F": "minecraft:phantom_membrane",
+    "H": "minecraft:feather",
+    "D": "minecraft:diamond",
+    "B": "minecraft:netherite_boots"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:supreme_boots"
+  }
+}

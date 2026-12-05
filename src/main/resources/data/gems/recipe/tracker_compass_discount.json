@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EHE",
+    "PCP",
+    "EHE"
+  ],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "H": "minecraft:player_head",
+    "P": "minecraft:prismarine_crystals",
+    "C": "minecraft:compass"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:tracker_compass"
+  }
+}

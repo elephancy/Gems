@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GHG",
+    "DSD",
+    "GHG"
+  ],
+  "key": {
+    "G": "minecraft:ghast_tear",
+    "H": "minecraft:player_head",
+    "D": "minecraft:diamond",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:blood_oath_blade"
+  }
+}

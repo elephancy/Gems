@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "FHF",
+    "NBN",
+    "FHF"
+  ],
+  "key": {
+    "F": "minecraft:phantom_membrane",
+    "H": "minecraft:rabbit_foot",
+    "N": "minecraft:netherite_ingot",
+    "B": "minecraft:netherite_boots"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:supreme_boots"
+  }
+}

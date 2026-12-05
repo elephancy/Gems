@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GNG",
+    "FSF",
+    "GNG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:netherite_ingot",
+    "F": "minecraft:feather",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:duelists_rapier"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EHE",
+    "LCL",
+    "EHE"
+  ],
+  "key": {
+    "E": "minecraft:ender_eye",
+    "H": "minecraft:player_head",
+    "L": "minecraft:lodestone",
+    "C": "minecraft:compass"
+  },
+  "result": {
+    "count": 1,
+    "id": "gems:tracker_compass"
+  }
+}
